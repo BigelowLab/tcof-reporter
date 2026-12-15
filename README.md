@@ -11,128 +11,128 @@ Lab](https://www.bigelow.org/science/lab/computational-oceanography/)
 - `per` the period of time the variable represents
 - `param` short hand parameter name
 - `count` number of records available
-- `age` the time between the current report date, `2026-12-14`, and the
+- `age` the time between the current report date, `2026-12-15`, and the
   most recent record. Negative is a forecast date ahead of run date.
 
 ## [Copernicus NWA Ocean Physics Reanalysis](https://data.marine.copernicus.eu/product/GLOBAL_MULTIYEAR_PHY_001_030/description) for Northwest Atlantic GLOBAL_MULTIYEAR_PHY_001_030
 
 | firstdate  | lastdate   | per        | param   | count | age       |
 |:-----------|:-----------|:-----------|:--------|------:|:----------|
-| 1993-01-01 | 2026-06-23 | day        | bottomT | 12227 | 174 days  |
-| 1993-01-01 | 2026-06-01 | month      | bottomT |   414 | 196 days  |
-| 2004-01-01 | 2004-12-01 | month-clim | bottomT |    12 | 8048 days |
-| 1993-01-01 | 2026-06-23 | day        | mlotst  | 12227 | 174 days  |
-| 2004-01-01 | 2004-12-01 | month      | mlotst  |    12 | 8048 days |
-| 2004-01-01 | 2004-12-01 | month-clim | mlotst  |    12 | 8048 days |
-| 2004-01-01 | 2004-12-01 | month-clim | siconc  |    12 | 8048 days |
-| 2004-01-01 | 2004-12-01 | month-clim | sithick |    12 | 8048 days |
-| 1993-01-01 | 2026-06-23 | day        | so      | 12227 | 174 days  |
-| 1993-01-01 | 2026-06-01 | month      | so      |   402 | 196 days  |
-| 2004-01-01 | 2004-12-01 | month-clim | so      |    12 | 8048 days |
-| 1993-01-01 | 2026-06-23 | day        | thetao  | 12227 | 174 days  |
-| 1993-01-01 | 2026-06-01 | month      | thetao  |   402 | 196 days  |
-| 2004-01-01 | 2004-12-01 | month-clim | thetao  |    12 | 8048 days |
-| 1993-01-01 | 2026-06-23 | day        | uo      | 12227 | 174 days  |
-| 1993-01-01 | 2026-06-01 | month      | uo      |   402 | 196 days  |
-| 2004-01-01 | 2004-12-01 | month-clim | uo      |    12 | 8048 days |
-| 2004-01-01 | 2004-12-01 | month-clim | usi     |    12 | 8048 days |
-| 1993-01-01 | 2026-06-23 | day        | vo      | 12227 | 174 days  |
-| 1993-01-01 | 2026-06-01 | month      | vo      |   402 | 196 days  |
-| 2004-01-01 | 2004-12-01 | month-clim | vo      |    12 | 8048 days |
-| 2004-01-01 | 2004-12-01 | month-clim | vsi     |    12 | 8048 days |
-| 1993-01-01 | 2026-06-23 | day        | zos     | 12227 | 174 days  |
-| 1993-01-01 | 2026-06-01 | month      | zos     |   402 | 196 days  |
-| 2004-01-01 | 2004-12-01 | month-clim | zos     |    12 | 8048 days |
+| 1993-01-01 | 2026-06-23 | day        | bottomT | 12227 | 175 days  |
+| 1993-01-01 | 2026-06-01 | month      | bottomT |   414 | 197 days  |
+| 2004-01-01 | 2004-12-01 | month-clim | bottomT |    12 | 8049 days |
+| 1993-01-01 | 2026-06-23 | day        | mlotst  | 12227 | 175 days  |
+| 2004-01-01 | 2004-12-01 | month      | mlotst  |    12 | 8049 days |
+| 2004-01-01 | 2004-12-01 | month-clim | mlotst  |    12 | 8049 days |
+| 2004-01-01 | 2004-12-01 | month-clim | siconc  |    12 | 8049 days |
+| 2004-01-01 | 2004-12-01 | month-clim | sithick |    12 | 8049 days |
+| 1993-01-01 | 2026-06-23 | day        | so      | 12227 | 175 days  |
+| 1993-01-01 | 2026-06-01 | month      | so      |   402 | 197 days  |
+| 2004-01-01 | 2004-12-01 | month-clim | so      |    12 | 8049 days |
+| 1993-01-01 | 2026-06-23 | day        | thetao  | 12227 | 175 days  |
+| 1993-01-01 | 2026-06-01 | month      | thetao  |   402 | 197 days  |
+| 2004-01-01 | 2004-12-01 | month-clim | thetao  |    12 | 8049 days |
+| 1993-01-01 | 2026-06-23 | day        | uo      | 12227 | 175 days  |
+| 1993-01-01 | 2026-06-01 | month      | uo      |   402 | 197 days  |
+| 2004-01-01 | 2004-12-01 | month-clim | uo      |    12 | 8049 days |
+| 2004-01-01 | 2004-12-01 | month-clim | usi     |    12 | 8049 days |
+| 1993-01-01 | 2026-06-23 | day        | vo      | 12227 | 175 days  |
+| 1993-01-01 | 2026-06-01 | month      | vo      |   402 | 197 days  |
+| 2004-01-01 | 2004-12-01 | month-clim | vo      |    12 | 8049 days |
+| 2004-01-01 | 2004-12-01 | month-clim | vsi     |    12 | 8049 days |
+| 1993-01-01 | 2026-06-23 | day        | zos     | 12227 | 175 days  |
+| 1993-01-01 | 2026-06-01 | month      | zos     |   402 | 197 days  |
+| 2004-01-01 | 2004-12-01 | month-clim | zos     |    12 | 8049 days |
 
 ## [Copernicus NWA Ocean Physics Analysis and Forecast](https://data.marine.copernicus.eu/product/GLOBAL_ANALYSISFORECAST_PHY_001_024/description) for Northwest Atlantic GLOBAL_ANALYSISFORECAST_PHY_001_024
 
 | firstdate  | lastdate   | per   | param  | count | age     |
 |:-----------|:-----------|:------|:-------|------:|:--------|
-| 2026-06-24 | 2026-12-22 | day   | mlotst |   182 | -8 days |
-| 2022-06-01 | 2026-12-22 | day   | pbo    |  1666 | -8 days |
-| 2026-06-24 | 2026-12-22 | day   | so     |   198 | -8 days |
-| 2026-06-01 | 2026-12-01 | month | so     |     7 | 13 days |
-| 2022-06-01 | 2026-12-22 | day   | sob    |  1666 | -8 days |
-| 2026-06-24 | 2026-12-22 | day   | thetao |   198 | -8 days |
-| 2026-06-01 | 2026-12-01 | month | thetao |     7 | 13 days |
-| 2026-06-24 | 2026-12-22 | day   | tob    |   182 | -8 days |
-| 2026-06-01 | 2026-12-01 | month | tob    |     7 | 13 days |
-| 2026-06-24 | 2026-12-22 | day   | uo     |   182 | -8 days |
-| 2026-06-01 | 2026-12-01 | month | uo     |     7 | 13 days |
-| 2026-06-24 | 2026-12-22 | day   | vo     |   182 | -8 days |
-| 2026-06-01 | 2026-12-01 | month | vo     |     7 | 13 days |
-| 2022-06-01 | 2026-12-22 | day   | wo     |  1666 | -8 days |
-| 2026-06-24 | 2026-12-22 | day   | zos    |   182 | -8 days |
-| 2026-06-01 | 2026-12-01 | month | zos    |     7 | 13 days |
+| 2026-06-24 | 2026-12-23 | day   | mlotst |   183 | -8 days |
+| 2022-06-01 | 2026-12-23 | day   | pbo    |  1667 | -8 days |
+| 2026-06-24 | 2026-12-23 | day   | so     |   200 | -8 days |
+| 2026-06-01 | 2026-12-01 | month | so     |     7 | 14 days |
+| 2022-06-01 | 2026-12-23 | day   | sob    |  1667 | -8 days |
+| 2026-06-24 | 2026-12-23 | day   | thetao |   200 | -8 days |
+| 2026-06-01 | 2026-12-01 | month | thetao |     7 | 14 days |
+| 2026-06-24 | 2026-12-23 | day   | tob    |   183 | -8 days |
+| 2026-06-01 | 2026-12-01 | month | tob    |     7 | 14 days |
+| 2026-06-24 | 2026-12-23 | day   | uo     |   183 | -8 days |
+| 2026-06-01 | 2026-12-01 | month | uo     |     7 | 14 days |
+| 2026-06-24 | 2026-12-23 | day   | vo     |   183 | -8 days |
+| 2026-06-01 | 2026-12-01 | month | vo     |     7 | 14 days |
+| 2022-06-01 | 2026-12-23 | day   | wo     |  1667 | -8 days |
+| 2026-06-24 | 2026-12-23 | day   | zos    |   183 | -8 days |
+| 2026-06-01 | 2026-12-01 | month | zos    |     7 | 14 days |
 
 ## [Global Ocean Biogeochemistry Hindcast](https://data.marine.copernicus.eu/product/GLOBAL_MULTIYEAR_BGC_001_029/description) for World GLOBAL_MULTIYEAR_BGC_001_029
 
 | firstdate  | lastdate   | per | param | count | age       |
 |:-----------|:-----------|:----|:------|------:|:----------|
-| 1993-01-01 | 2026-05-31 | day | chl   | 12204 | 197 days  |
-| 1993-01-01 | 2026-05-31 | day | no3   | 12204 | 197 days  |
-| 1993-01-01 | 2022-12-31 | day | nppv  | 10957 | 1444 days |
-| 1993-01-01 | 2026-05-31 | day | o2    | 36612 | 197 days  |
-| 1993-01-01 | 2026-05-31 | day | po4   | 12204 | 197 days  |
-| 1993-01-01 | 2026-05-31 | day | si    | 12204 | 197 days  |
+| 1993-01-01 | 2026-05-31 | day | chl   | 12204 | 198 days  |
+| 1993-01-01 | 2026-05-31 | day | no3   | 12204 | 198 days  |
+| 1993-01-01 | 2022-12-31 | day | nppv  | 10957 | 1445 days |
+| 1993-01-01 | 2026-05-31 | day | o2    | 36612 | 198 days  |
+| 1993-01-01 | 2026-05-31 | day | po4   | 12204 | 198 days  |
+| 1993-01-01 | 2026-05-31 | day | si    | 12204 | 198 days  |
 
 ## [Global Ocean Biogeochemistry Analysis and Forecast](https://data.marine.copernicus.eu/product/GLOBAL_ANALYSISFORECAST_BGC_001_028/description) for World GLOBAL_ANALYSISFORECAST_BGC_001_028
 
 | firstdate  | lastdate   | per | param | count | age     |
 |:-----------|:-----------|:----|:------|------:|:--------|
-| 2026-06-01 | 2026-12-22 | day | chl   |   205 | -8 days |
-| 2026-06-01 | 2026-12-22 | day | no3   |   205 | -8 days |
-| 2023-01-01 | 2026-12-22 | day | nppv  |  1452 | -8 days |
-| 2026-06-01 | 2026-12-22 | day | o2    |   615 | -8 days |
-| 2021-11-01 | 2026-12-22 | day | phyc  |  1878 | -8 days |
-| 2026-06-01 | 2026-12-22 | day | po4   |   205 | -8 days |
-| 2026-06-01 | 2026-12-22 | day | si    |   205 | -8 days |
-| 2023-11-29 | 2026-12-22 | day | zooc  |  1120 | -8 days |
+| 2026-06-01 | 2026-12-23 | day | chl   |   206 | -8 days |
+| 2026-06-01 | 2026-12-23 | day | no3   |   206 | -8 days |
+| 2023-01-01 | 2026-12-23 | day | nppv  |  1453 | -8 days |
+| 2026-06-01 | 2026-12-23 | day | o2    |   618 | -8 days |
+| 2021-11-01 | 2026-12-23 | day | phyc  |  1879 | -8 days |
+| 2026-06-01 | 2026-12-23 | day | po4   |   206 | -8 days |
+| 2026-06-01 | 2026-12-23 | day | si    |   206 | -8 days |
+| 2023-11-29 | 2026-12-23 | day | zooc  |  1121 | -8 days |
 
 ## [OBPG](https://oceancolor.gsfc.nasa.gov/) for world (mixed resolutions, AQUA MODIS)
 
 | firstdate  | lastdate   | per  | param   | res | count | age       |
 |:-----------|:-----------|:-----|:--------|:----|------:|:----------|
-| 2002-07-04 | 2023-11-30 | CU   | chlor_a | 9km |    47 | 1110 days |
-| 2003-06-01 | 2024-06-30 | MC   | chlor_a | 9km |    81 | 897 days  |
-| 2024-12-01 | 2024-12-31 | MO   | chlor_a | 4km |   285 | 713 days  |
-| 2002-09-21 | 2023-12-20 | SCAU | chlor_a | 9km |     7 | 1090 days |
-| 2003-03-21 | 2024-06-20 | SCSP | chlor_a | 9km |    11 | 907 days  |
-| 2002-06-21 | 2024-09-20 | SCSU | chlor_a | 9km |     8 | 815 days  |
-| 2002-12-21 | 2024-03-20 | SCWI | chlor_a | 9km |     8 | 999 days  |
-| 2023-01-01 | 2023-12-31 | YR   | chlor_a | 9km |    41 | 1079 days |
-| 2002-07-04 | 2023-11-30 | CU   | par     | 9km |    46 | 1110 days |
-| 2003-06-01 | 2024-06-30 | MC   | par     | 9km |    35 | 897 days  |
-| 2024-12-01 | 2024-12-31 | MO   | par     | 4km |   285 | 713 days  |
-| 2002-09-21 | 2023-12-20 | SCAU | par     | 9km |     7 | 1090 days |
-| 2003-03-21 | 2024-06-20 | SCSP | par     | 9km |    11 | 907 days  |
-| 2002-06-21 | 2024-09-20 | SCSU | par     | 9km |     8 | 815 days  |
-| 2002-12-21 | 2024-03-20 | SCWI | par     | 9km |     7 | 999 days  |
-| 2023-01-01 | 2023-12-31 | YR   | par     | 9km |    41 | 1079 days |
-| 2002-07-04 | 2023-11-30 | CU   | pic     | 9km |    45 | 1110 days |
-| 2003-06-01 | 2024-06-30 | MC   | pic     | 9km |    35 | 897 days  |
-| 2024-12-01 | 2024-12-31 | MO   | pic     | 4km |   285 | 713 days  |
-| 2002-09-21 | 2023-12-20 | SCAU | pic     | 9km |     7 | 1090 days |
-| 2003-03-21 | 2024-06-20 | SCSP | pic     | 9km |    11 | 907 days  |
-| 2002-06-21 | 2024-09-20 | SCSU | pic     | 9km |     8 | 815 days  |
-| 2002-12-21 | 2024-03-20 | SCWI | pic     | 9km |     7 | 999 days  |
-| 2023-01-01 | 2023-12-31 | YR   | pic     | 9km |    41 | 1079 days |
-| 2002-07-04 | 2023-11-30 | CU   | poc     | 9km |    45 | 1110 days |
-| 2003-06-01 | 2024-06-30 | MC   | poc     | 9km |    35 | 897 days  |
-| 2024-12-01 | 2024-12-31 | MO   | poc     | 4km |   285 | 713 days  |
-| 2002-09-21 | 2023-12-20 | SCAU | poc     | 9km |     7 | 1090 days |
-| 2003-03-21 | 2024-06-20 | SCSP | poc     | 9km |    11 | 907 days  |
-| 2002-06-21 | 2024-09-20 | SCSU | poc     | 9km |     8 | 815 days  |
-| 2002-12-21 | 2024-03-20 | SCWI | poc     | 9km |     7 | 999 days  |
-| 2023-01-01 | 2023-12-31 | YR   | poc     | 9km |    41 | 1079 days |
-| 2002-07-04 | 2024-11-30 | CU   | sst     | 9km |    21 | 744 days  |
-| 2003-06-01 | 2024-06-30 | MC   | sst     | 9km |    41 | 897 days  |
-| 2024-12-01 | 2024-12-31 | MO   | sst     | 4km |   275 | 713 days  |
-| 2002-09-21 | 2023-12-20 | SCAU | sst     | 9km |     6 | 1090 days |
-| 2003-03-21 | 2024-06-20 | SCSP | sst     | 9km |     6 | 907 days  |
-| 2002-06-21 | 2024-09-20 | SCSU | sst     | 9km |     6 | 815 days  |
-| 2002-12-21 | 2024-03-20 | SCWI | sst     | 9km |     6 | 999 days  |
-| 2023-01-01 | 2023-12-31 | YR   | sst     | 9km |    43 | 1079 days |
+| 2002-07-04 | 2023-11-30 | CU   | chlor_a | 9km |    47 | 1111 days |
+| 2003-06-01 | 2024-06-30 | MC   | chlor_a | 9km |    81 | 898 days  |
+| 2024-12-01 | 2024-12-31 | MO   | chlor_a | 4km |   285 | 714 days  |
+| 2002-09-21 | 2023-12-20 | SCAU | chlor_a | 9km |     7 | 1091 days |
+| 2003-03-21 | 2024-06-20 | SCSP | chlor_a | 9km |    11 | 908 days  |
+| 2002-06-21 | 2024-09-20 | SCSU | chlor_a | 9km |     8 | 816 days  |
+| 2002-12-21 | 2024-03-20 | SCWI | chlor_a | 9km |     8 | 1000 days |
+| 2023-01-01 | 2023-12-31 | YR   | chlor_a | 9km |    41 | 1080 days |
+| 2002-07-04 | 2023-11-30 | CU   | par     | 9km |    46 | 1111 days |
+| 2003-06-01 | 2024-06-30 | MC   | par     | 9km |    35 | 898 days  |
+| 2024-12-01 | 2024-12-31 | MO   | par     | 4km |   285 | 714 days  |
+| 2002-09-21 | 2023-12-20 | SCAU | par     | 9km |     7 | 1091 days |
+| 2003-03-21 | 2024-06-20 | SCSP | par     | 9km |    11 | 908 days  |
+| 2002-06-21 | 2024-09-20 | SCSU | par     | 9km |     8 | 816 days  |
+| 2002-12-21 | 2024-03-20 | SCWI | par     | 9km |     7 | 1000 days |
+| 2023-01-01 | 2023-12-31 | YR   | par     | 9km |    41 | 1080 days |
+| 2002-07-04 | 2023-11-30 | CU   | pic     | 9km |    45 | 1111 days |
+| 2003-06-01 | 2024-06-30 | MC   | pic     | 9km |    35 | 898 days  |
+| 2024-12-01 | 2024-12-31 | MO   | pic     | 4km |   285 | 714 days  |
+| 2002-09-21 | 2023-12-20 | SCAU | pic     | 9km |     7 | 1091 days |
+| 2003-03-21 | 2024-06-20 | SCSP | pic     | 9km |    11 | 908 days  |
+| 2002-06-21 | 2024-09-20 | SCSU | pic     | 9km |     8 | 816 days  |
+| 2002-12-21 | 2024-03-20 | SCWI | pic     | 9km |     7 | 1000 days |
+| 2023-01-01 | 2023-12-31 | YR   | pic     | 9km |    41 | 1080 days |
+| 2002-07-04 | 2023-11-30 | CU   | poc     | 9km |    45 | 1111 days |
+| 2003-06-01 | 2024-06-30 | MC   | poc     | 9km |    35 | 898 days  |
+| 2024-12-01 | 2024-12-31 | MO   | poc     | 4km |   285 | 714 days  |
+| 2002-09-21 | 2023-12-20 | SCAU | poc     | 9km |     7 | 1091 days |
+| 2003-03-21 | 2024-06-20 | SCSP | poc     | 9km |    11 | 908 days  |
+| 2002-06-21 | 2024-09-20 | SCSU | poc     | 9km |     8 | 816 days  |
+| 2002-12-21 | 2024-03-20 | SCWI | poc     | 9km |     7 | 1000 days |
+| 2023-01-01 | 2023-12-31 | YR   | poc     | 9km |    41 | 1080 days |
+| 2002-07-04 | 2024-11-30 | CU   | sst     | 9km |    21 | 745 days  |
+| 2003-06-01 | 2024-06-30 | MC   | sst     | 9km |    41 | 898 days  |
+| 2024-12-01 | 2024-12-31 | MO   | sst     | 4km |   275 | 714 days  |
+| 2002-09-21 | 2023-12-20 | SCAU | sst     | 9km |     6 | 1091 days |
+| 2003-03-21 | 2024-06-20 | SCSP | sst     | 9km |     6 | 908 days  |
+| 2002-06-21 | 2024-09-20 | SCSU | sst     | 9km |     6 | 816 days  |
+| 2002-12-21 | 2024-03-20 | SCWI | sst     | 9km |     6 | 1000 days |
+| 2023-01-01 | 2023-12-31 | YR   | sst     | 9km |    43 | 1080 days |
 
 ## [OBPG](https://oceancolor.gsfc.nasa.gov/) for Northwest Atlantic (all 4km res, AQUA and TERRA MODIS)
 
@@ -140,28 +140,28 @@ Runs daily at 1100.
 
 | firstdate  | lastdate   | per  | param        | count | age       |
 |:-----------|:-----------|:-----|:-------------|------:|:----------|
-| 2004-01-16 | 2025-02-06 | 16DR | chlor_a      |  7693 | 676 days  |
-| 2004-02-01 | 2025-02-06 | 32DR | chlor_a      |  7677 | 676 days  |
-| 2004-01-08 | 2025-02-06 | 8DR  | chlor_a      |  7701 | 676 days  |
-| 2002-07-03 | 2026-08-16 | DAY  | chlor_a      |  8804 | 120 days  |
-| 2002-07-01 | 2023-12-01 | MO   | chlor_a      |   258 | 1109 days |
-| 2004-02-08 | 2022-11-30 | 8DR  | chlor_a_cum  |  6871 | 1475 days |
-| 2004-02-01 | 2022-11-30 | DAY  | chlor_a_cum  |  6878 | 1475 days |
-| 2004-02-08 | 2023-03-13 | 8DR  | chlor_a_fill |  6974 | 1372 days |
-| 2004-02-01 | 2023-03-13 | DAY  | chlor_a_fill |  6981 | 1372 days |
-| 2004-01-08 | 2025-02-06 | 8DR  | par          |  7701 | 676 days  |
-| 2002-07-04 | 2026-08-14 | DAY  | par          |  8801 | 122 days  |
-| 2002-07-01 | 2023-12-01 | MO   | par          |   258 | 1109 days |
-| 2004-01-08 | 2025-02-06 | 8DR  | pic          |  7701 | 676 days  |
-| 2002-07-04 | 2026-08-14 | DAY  | pic          |  8801 | 122 days  |
-| 2002-07-01 | 2023-12-01 | MO   | pic          |   258 | 1109 days |
-| 2004-01-08 | 2025-02-06 | 8DR  | poc          |  7701 | 676 days  |
-| 2002-07-04 | 2026-08-14 | DAY  | poc          |  8801 | 122 days  |
-| 2002-07-01 | 2023-12-01 | MO   | poc          |   258 | 1109 days |
-| 2004-01-08 | 2025-02-06 | 8DR  | sst          |  7700 | 676 days  |
-| 2002-07-03 | 2026-08-13 | DAY  | sst          |  8800 | 123 days  |
-| 2002-07-01 | 2023-11-01 | MO   | sst          |   256 | 1139 days |
-| 2004-01-08 | 2025-02-06 | 8DR  | sst_slope    |  7700 | 676 days  |
+| 2004-01-16 | 2025-02-06 | 16DR | chlor_a      |  7693 | 677 days  |
+| 2004-02-01 | 2025-02-06 | 32DR | chlor_a      |  7677 | 677 days  |
+| 2004-01-08 | 2025-02-06 | 8DR  | chlor_a      |  7701 | 677 days  |
+| 2002-07-03 | 2026-08-16 | DAY  | chlor_a      |  8804 | 121 days  |
+| 2002-07-01 | 2023-12-01 | MO   | chlor_a      |   258 | 1110 days |
+| 2004-02-08 | 2022-11-30 | 8DR  | chlor_a_cum  |  6871 | 1476 days |
+| 2004-02-01 | 2022-11-30 | DAY  | chlor_a_cum  |  6878 | 1476 days |
+| 2004-02-08 | 2023-03-13 | 8DR  | chlor_a_fill |  6974 | 1373 days |
+| 2004-02-01 | 2023-03-13 | DAY  | chlor_a_fill |  6981 | 1373 days |
+| 2004-01-08 | 2025-02-06 | 8DR  | par          |  7701 | 677 days  |
+| 2002-07-04 | 2026-08-14 | DAY  | par          |  8801 | 123 days  |
+| 2002-07-01 | 2023-12-01 | MO   | par          |   258 | 1110 days |
+| 2004-01-08 | 2025-02-06 | 8DR  | pic          |  7701 | 677 days  |
+| 2002-07-04 | 2026-08-14 | DAY  | pic          |  8801 | 123 days  |
+| 2002-07-01 | 2023-12-01 | MO   | pic          |   258 | 1110 days |
+| 2004-01-08 | 2025-02-06 | 8DR  | poc          |  7701 | 677 days  |
+| 2002-07-04 | 2026-08-14 | DAY  | poc          |  8801 | 123 days  |
+| 2002-07-01 | 2023-12-01 | MO   | poc          |   258 | 1110 days |
+| 2004-01-08 | 2025-02-06 | 8DR  | sst          |  7700 | 677 days  |
+| 2002-07-03 | 2026-08-13 | DAY  | sst          |  8800 | 124 days  |
+| 2002-07-01 | 2023-11-01 | MO   | sst          |   256 | 1140 days |
+| 2004-01-08 | 2025-02-06 | 8DR  | sst_slope    |  7700 | 677 days  |
 
 ## [MUR](https://podaac.jpl.nasa.gov/MEaSUREs-MUR) for Northwest Atlantic (all 0.01 degree res, daily)
 
@@ -169,10 +169,10 @@ Runs daily at 1150.
 
 | firstdate  | lastdate   | per | param     | count | age       |
 |:-----------|:-----------|:----|:----------|------:|:----------|
-| 2004-01-01 | 2026-12-12 | DAY | sst       |  8382 | 2 days    |
-| 2004-01-01 | 2024-05-01 | MON | sst       |   245 | 957 days  |
-| 2004-01-01 | 2023-12-30 | DAY | sst_cum   |  7304 | 1080 days |
-| 2004-01-01 | 2026-12-12 | DAY | sst_slope |  8382 | 2 days    |
+| 2004-01-01 | 2026-12-13 | DAY | sst       |  8383 | 2 days    |
+| 2004-01-01 | 2024-05-01 | MON | sst       |   245 | 958 days  |
+| 2004-01-01 | 2023-12-30 | DAY | sst_cum   |  7304 | 1081 days |
+| 2004-01-01 | 2026-12-13 | DAY | sst_slope |  8383 | 2 days    |
 
 ## [NAM](https://www.ncei.noaa.gov/products/weather-climate-models/north-american-mesoscale) for Northeast US and Eastern Canada (all 12km res, daily)
 
@@ -180,21 +180,21 @@ Negative age means days ahead of the current date. Runs daily at 4am.
 
 | firstdate  | lastdate   | param   | trt   | count | age      |
 |:-----------|:-----------|:--------|:------|------:|:---------|
-| 2022-09-30 | 2026-02-27 | airtemp | max   |  7879 | 290 days |
-| 2022-09-30 | 2026-02-27 | airtemp | mean  |  7879 | 290 days |
-| 2022-09-30 | 2026-02-27 | airtemp | min   |  7879 | 290 days |
-| 2022-09-30 | 2026-02-27 | cloud   | mean  |  3205 | 290 days |
-| 2022-09-30 | 2026-02-27 | precip  | sum   |  7878 | 290 days |
-| 2022-09-30 | 2026-02-27 | relhum  | mean  |  7879 | 290 days |
-| 2022-09-30 | 2026-02-27 | sncvr   | mean  |  7873 | 290 days |
-| 2022-09-30 | 2026-02-27 | sndep   | mean  |  7879 | 290 days |
-| 2022-09-30 | 2026-02-27 | trnstr  | mean  |  7874 | 290 days |
-| 2022-09-30 | 2026-02-27 | uwind   | mean  |  7879 | 290 days |
-| 2022-09-30 | 2026-02-27 | vegcvr  | mean  |  7874 | 290 days |
-| 2022-09-30 | 2026-02-27 | vegtyp  | first |  7874 | 290 days |
-| 2022-09-30 | 2026-02-27 | vis     | mean  |  4719 | 290 days |
-| 2022-09-30 | 2026-02-27 | vwind   | mean  |  7879 | 290 days |
-| 2022-09-30 | 2026-02-27 | wilt    | mean  |  7874 | 290 days |
+| 2022-09-30 | 2026-02-27 | airtemp | max   |  7879 | 291 days |
+| 2022-09-30 | 2026-02-27 | airtemp | mean  |  7879 | 291 days |
+| 2022-09-30 | 2026-02-27 | airtemp | min   |  7879 | 291 days |
+| 2022-09-30 | 2026-02-27 | cloud   | mean  |  3205 | 291 days |
+| 2022-09-30 | 2026-02-27 | precip  | sum   |  7878 | 291 days |
+| 2022-09-30 | 2026-02-27 | relhum  | mean  |  7879 | 291 days |
+| 2022-09-30 | 2026-02-27 | sncvr   | mean  |  7873 | 291 days |
+| 2022-09-30 | 2026-02-27 | sndep   | mean  |  7879 | 291 days |
+| 2022-09-30 | 2026-02-27 | trnstr  | mean  |  7874 | 291 days |
+| 2022-09-30 | 2026-02-27 | uwind   | mean  |  7879 | 291 days |
+| 2022-09-30 | 2026-02-27 | vegcvr  | mean  |  7874 | 291 days |
+| 2022-09-30 | 2026-02-27 | vegtyp  | first |  7874 | 291 days |
+| 2022-09-30 | 2026-02-27 | vis     | mean  |  4719 | 291 days |
+| 2022-09-30 | 2026-02-27 | vwind   | mean  |  7879 | 291 days |
+| 2022-09-30 | 2026-02-27 | wilt    | mean  |  7874 | 291 days |
 
 ## [OISST](https://www.ncei.noaa.gov/products/optimum-interpolation-sst) for the world (0.25 degree res, daily and annual res)
 
@@ -202,12 +202,12 @@ Daily download with annual summary run.
 
 | firstdate  | lastdate   | per | trt   | ltm | count | age      |
 |:-----------|:-----------|:----|:------|:----|------:|:---------|
-| 1982-01-01 | 2025-01-01 | ann | max   | NA  |    44 | 712 days |
-| 1982-01-01 | 2025-01-01 | ann | mean  | NA  |    44 | 712 days |
-| 1982-01-01 | 2025-01-01 | ann | min   | NA  |    44 | 712 days |
-| 1982-01-01 | 2025-01-01 | ann | range | NA  |    44 | 712 days |
-| 1982-01-01 | 2025-01-01 | ann | sum   | NA  |    44 | 712 days |
-| 1981-09-01 | 2026-12-12 | day | mean  | NA  | 16539 | 2 days   |
+| 1982-01-01 | 2025-01-01 | ann | max   | NA  |    44 | 713 days |
+| 1982-01-01 | 2025-01-01 | ann | mean  | NA  |    44 | 713 days |
+| 1982-01-01 | 2025-01-01 | ann | min   | NA  |    44 | 713 days |
+| 1982-01-01 | 2025-01-01 | ann | range | NA  |    44 | 713 days |
+| 1982-01-01 | 2025-01-01 | ann | sum   | NA  |    44 | 713 days |
+| 1981-09-01 | 2026-12-12 | day | mean  | NA  | 16539 | 3 days   |
 
 ## [ERSST](https://www.ncei.noaa.gov/products/extended-reconstructed-sst) for the world (2 degree res, monthly res)
 
@@ -216,5 +216,5 @@ on the 28th; may lag by multiple months depending upon upstream source.
 
 | firstdate  | lastdate   | anomaly | count | age     |
 |:-----------|:-----------|:--------|------:|:--------|
-| 1854-01-01 | 2026-10-01 | FALSE   |  2074 | 74 days |
-| 1854-01-01 | 2026-10-01 | TRUE    |  2074 | 74 days |
+| 1854-01-01 | 2026-10-01 | FALSE   |  2074 | 75 days |
+| 1854-01-01 | 2026-10-01 | TRUE    |  2074 | 75 days |
